@@ -1,0 +1,21 @@
+# =====================================================================
+# .gitignore — o que o Git NÃO deve guardar no repositório
+# =====================================================================
+# ONDE FICA: na raiz do projeto, ao lado do README.md.
+# O ponto no começo do nome faz parte: o arquivo se chama ".gitignore".
+# Se você já tem um, pode substituir por este.
+#
+# POR QUE EXISTE
+#   Quando o Python roda, ele cria pastas __pycache__ com arquivos .pyc
+#   (uma versão "pré-traduzida" do código). Elas são recriadas sozinhas
+#   e só bagunçam o repositório. Cada linha abaixo é um padrão de nome
+#   que o Git passa a ignorar.
+# =====================================================================
+
+# Arquivos que o Python cria sozinho
+__pycache__/
+*.pyc
+
+# Ambiente virtual do Python (se você criar um)
+.venv/
+venv/
